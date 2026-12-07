@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide profile · Skarduo</title>
+<meta name="description" content="Meet a local guide in Skardu and Gilgit-Baltistan and request your dates.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='12' cy='16' r='10' fill='%23e9782f'/%3E%3Ccircle cx='20' cy='16' r='10' fill='%230f4c6b' fill-opacity='.85'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="top" aria-label="Main">
+  <a class="brand" href="index.html"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#e9782f"/><circle cx="19" cy="11" r="10" fill="#fff" fill-opacity=".85"/></svg><span>Skard<b>uo</b><small>Skardu guides &amp; tours</small></span></a>
+  <div class="links"><a href="index.html#guides" aria-current="page">Find a guide</a><a href="index.html#how">How it works</a><a href="tours.html">Tours</a><a href="index.html#join">Become a guide</a></div>
+  <label class="cur" for="cur"><span>Currency</span><select id="cur"><option value="USD">US$ USD</option><option value="GBP">£ GBP</option><option value="EUR">€ EUR</option><option value="AUD">A$ AUD</option><option value="CAD">C$ CAD</option></select></label>
+</nav>
+
+<div class="banner"><img id="bImg" src="img/katpana.jpg" alt=""><span class="credit" id="bCap"></span></div>
+<main class="band" style="padding-top:0"><div class="wrap">
+  <div class="phead"><span id="pAva"></span><div><h1 id="pName">Guide</h1><div class="meta" id="pMeta"></div></div></div>
+  <div class="facts" id="pFacts"></div>
+  <div class="pgrid">
+    <div>
+      <h2>About</h2>
+      <p id="pBio" style="font-size:17px"></p>
+      <div class="chips" id="pChips" style="margin-top:12px"></div>
+      <h2>Days with <span id="pFirst"></span></h2>
+      <div class="dlist" id="pDays"></div>
+      <h2>Reviews</h2>
+      <p class="lede">No reviews yet. Reviews appear here after a completed booking. We never edit or remove them.</p>
+      <h2>Nearby guides</h2>
+      <div class="ggrid" id="pMore" style="margin-top:8px"></div>
+    </div>
+    <form class="panel req" id="req" novalidate>
+      <h2>Request <span id="rFirst"></span></h2>
+      <p style="color:var(--soft);font-size:15px;margin:0 0 14px">Free to ask. We confirm within 24 hours, then you pay a 20% deposit.</p>
+      <div class="fields">
+        <label for="rFrom">First day<input id="rFrom" type="date"></label>
+        <label for="rTo">Last day<input id="rTo" type="date"></label>
+        <div class="full"><div style="font-size:14px;font-weight:600;margin-bottom:4px">People</div><div class="step"><button type="button" id="minus" aria-label="Fewer people">−</button><output id="pax">2</output><button type="button" id="plus" aria-label="More people">+</button></div> <span id="maxNote" style="font-size:13px;color:var(--soft);margin-left:8px"></span></div>
+        <label class="full" for="rDay">What would you like to do?<select id="rDay"></select></label>
+        <label for="rName">Your name<input id="rName" autocomplete="name"></label>
+        <label for="rMail">Email<input id="rMail" type="email" autocomplete="email"></label>
+        <label class="full" for="rWa">WhatsApp (optional)<input id="rWa" type="tel" autocomplete="tel"></label>
+        <label class="full" for="rMsg">Message (optional)<textarea id="rMsg" placeholder="Interests, fitness, where you're staying…"></textarea></label>
+      </div>
+      <div class="est"><span id="estTxt" style="font-size:14px;color:var(--soft)"></span><strong id="est"></strong></div>
+      <p style="font-size:13px;color:var(--soft);margin:4px 0 0">Guiding fee for your group. Transport, meals and tickets are extra.</p>
+      <p class="err" id="rErr" role="alert"></p>
+      <button class="btn pri" type="submit" style="width:100%">Send request</button>
+      <div class="out" id="rOut"><pre></pre><div class="row"><button class="btn ghost" type="button" id="rCopy">Copy</button><a class="btn ghost wa" target="_blank" rel="noopener">Send on WhatsApp</a><span class="note" id="rNote"></span></div></div>
+    </form>
+  </div>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <div class="cols">
+    <div><b>Skarduo</b>Local guides and small-group tours in Skardu and across Gilgit-Baltistan.</div>
+    <div><b>Talk to us</b>hello@skarduo.example<br>Replies within one working day</div>
+    <div><b>Explore</b><a href="index.html#guides">Find a guide</a><br><a href="tours.html">Tours</a><br><a href="index.html#join">Become a guide</a></div>
+  </div>
+  <p class="fine">Concept website. This is a sample profile of an invented person; contact details, prices and terms are samples. Banner photos from Wikimedia Commons: Katpana Desert by Imtiyaz Ali (CC BY-SA 3.0); Shigar Fort by Furqanlw (CC BY-SA 4.0); K2 from Concordia by Sallahuddin shah (CC BY-SA 4.0); Rakaposhi from Hunza by Wasif Mehmood Arain (CC BY-SA 4.0).</p>
+</div></footer>
+
+<script src="js/site.js"></script>
+<script>
+{
+const BAN={'Skardu':['img/katpana.jpg','Katpana cold desert, Skardu'],'Shigar & Khaplu':['img/shigar.jpg','Shigar Fort'],'Baltoro & K2':['img/k2.jpg','K2 from Concordia'],'Hunza':['img/hero.jpg','Rakaposhi from Hunza']};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+let g,pax=2;
+function load(){
+  g=GUIDES.find(x=>x.id===location.hash.slice(1))||GUIDES[0];
+  const first=g.name.split(' ')[0];
+  document.title=`${g.name}, ${g.area} guide · Skarduo`;
+  const b=BAN[g.area];$('bImg').src=b[0];$('bImg').alt=b[1];$('bCap').textContent=b[1];
+  $('pAva').innerHTML=avatar(g,140);$('pName').textContent=g.name;
+  $('pMeta').innerHTML=`${esc(g.base)} · ${esc(g.line)} <span class="sample">Sample profile</span>`;
+  $('pFirst').textContent=first;$('rFirst').textContent=first;
+  $('pBio').textContent=g.bio;
+  $('pChips').innerHTML=(g.women?'<span class="chip w">Woman guide</span>':'')+g.types.map(t=>`<span class="chip">${esc(t)}</span>`).join('');
+  pax=Math.min(pax,g.max);
+  $('rDay').innerHTML=g.days.map((d,i)=>`<option value="${i}">${esc(d[0])}</option>`).join('')+'<option value="-1">Something else (tell us below)</option>';
+  const m=today();$('rFrom').min=m;$('rTo').min=m;
+  const more=GUIDES.filter(x=>x.id!==g.id&&(x.area===g.area||x.types.some(t=>g.types.includes(t)))).slice(0,3);
+  $('pMore').innerHTML=more.map(x=>`<a class="gcard" href="guide.html#${x.id}"><div class="gtop">${avatar(x,56)}<div><h3>${esc(x.name)}</h3><small>${esc(x.base)}</small></div></div><p class="gline">${esc(x.line)}</p></a>`).join('');
+  $('rOut').style.display='none';
+  draw();window.scrollTo(0,0);
+}
+function draw(){
+  $('pFacts').innerHTML=[['From '+money(g.rate),'per day, for your group'],[g.years+' years','guiding'],[g.langs.join(', '),'languages'],['Up to '+g.max,'people per group'],['Not yet checked','licence (sample)']].map(f=>`<div><b>${esc(f[0])}</b>${esc(f[1])}</div>`).join('');
+  $('pDays').innerHTML=g.days.map(d=>`<div class="day"><h3>${esc(d[0])}</h3><p>${esc(d[1])}</p><div class="dp"><b>${d[3]?d[2]+' days':'About '+d[2]+' hours'}</b>${d[3]?money(g.rate*d[2])+' guiding':money(g.rate)+' a day'}</div></div>`).join('');
+  $('pax').textContent=pax;$('maxNote').textContent=`${g.name.split(' ')[0]} takes groups of up to ${g.max}`;
+  const f=$('rFrom').value,t=$('rTo').value,sel=g.days[+$('rDay').value];
+  let days=1;
+  if(f&&t&&parse(t)>=parse(f))days=Math.round((parse(t)-parse(f))/864e5)+1;
+  else if(sel&&sel[3])days=sel[2];
+  $('estTxt').textContent=`${days} day${days>1?'s':''} × ${money(g.rate)}`;$('est').textContent=money(days*g.rate);
+  return days;
+}
+$('minus').onclick=()=>{pax=Math.max(1,pax-1);draw()};
+$('plus').onclick=()=>{pax=Math.min(g.max,pax+1);draw()};
+['rFrom','rTo','rDay'].forEach(id=>$(id).addEventListener('change',()=>{if(id==='rFrom'&&$('rFrom').value&&(!$('rTo').value||$('rTo').value<$('rFrom').value))$('rTo').value=$('rFrom').value;$('rTo').min=$('rFrom').value||today();draw()}));
+$('req').addEventListener('submit',e=>{e.preventDefault();
+  const n=$('rName').value.trim(),m=$('rMail').value.trim(),f=$('rFrom').value;
+  if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){$('rErr').textContent='Please add your name and a valid email address.';return}
+  if(!f){$('rErr').textContent='Please choose your first day.';return}
+  $('rErr').textContent='';const days=draw(),sel=g.days[+$('rDay').value];
+  const s=`Guide request for Skarduo\nGuide: ${g.name} (${g.area})\nDates: ${f} to ${$('rTo').value||f} (${days} day${days>1?'s':''})\nPeople: ${pax}\nActivity: ${sel?sel[0]:'Something else'}\nEstimated guiding fee: ${money(days*g.rate)}\nName: ${n}\nEmail: ${m}${$('rWa').value.trim()?'\nWhatsApp: '+$('rWa').value.trim():''}${$('rMsg').value.trim()?'\nMessage: '+$('rMsg').value.trim():''}`;
+  sendRequest(s,{type:'guide-request',guide:g.id,from:f,to:$('rTo').value||f,people:pax,name:n,email:m},$('rOut'),$('rNote'));});
+copyBtn($('rCopy'),$('rOut').querySelector('pre'),$('rNote'));
+window.addEventListener('hashchange',load);
+initCurrency(draw);load();
+}
+</script>
+</body>
+</html>

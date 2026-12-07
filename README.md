@@ -1,20 +1,37 @@
-# Apricot Road Journeys
+# Skarduo: Skardu guides & tours
 
-A website for small-group tours in Gilgit-Baltistan, Pakistan. It offers three trips: Hunza Highlights (9 days), Best of Gilgit-Baltistan (14 days) and K2 Base Camp Trek (22 days).
+A website where travellers find and request local guides in Skardu, Shigar, Khaplu, the Baltoro (K2) and Hunza. Three small-group tours are offered as a second option.
 
-This is currently a **concept site**. The company name, phone number, email, prices and itineraries are samples. Replace them with real details before taking enquiries.
+**Concept site.** All eight guides are SAMPLE profiles of invented people. Replace them with real guides' details, photos and written consent before going live. The contact details, prices and terms are also samples.
 
-## Files
+## Pages
 
-- `index.html` is the whole site in one file: page, styles and script.
-- `img/` holds the photographs.
-- `docs/market-analysis.md` is the market review the trips and prices are based on.
+- `index.html`: home page, where travellers find a guide, read how it works and apply to become a guide
+- `guide.html#<id>`: one profile page for every guide, for example `guide.html#ali-hassan`, with a request form
+- `tours.html`: the three tours, with full itineraries and a price tool
+- `js/site.js`: guide data and shared code
+- `css/site.css`: shared styles for the home and guide pages
 
-## Editing
+## Switching on requests and WhatsApp
 
-- **Trips, itineraries and prices:** edit the `const T=[ ... ]` list near the bottom of `index.html`. Prices are in US dollars, per person, Islamabad to Islamabad.
-- **Currency rates:** edit the `const CUR={ ... }` line just below it. The rates are fixed estimates, so update them from time to time.
-- **Contact details:** they are in the footer, near the end of the HTML.
+Open `js/site.js` and change the two settings at the top:
+
+- `FORM_ENDPOINT`: your Formspree form address, for example `https://formspree.io/f/abcd1234`. Requests and guide applications will then be emailed to you.
+- `WHATSAPP`: your number in international format, digits only, for example `923001234567`. This adds a "Send on WhatsApp" button.
+
+## Adding or editing a guide
+
+Edit the `GUIDES` list in `js/site.js`. Each guide has:
+
+- `id`: the profile web address
+- `name`, `area` and `base`
+- `types` and `langs`: interests and languages
+- `years`: years guiding
+- `rate`: day rate in US$
+- `max`: largest group size
+- `line`: a one-line summary
+- `bio`
+- `days`: a list of `[title, description, hours or days, 1 if multi-day]`
 
 ## Publishing with GitHub Pages
 
@@ -30,6 +47,8 @@ To use your own domain, enter it under **Settings → Pages → Custom domain**.
 Turn on **Enforce HTTPS** once it becomes available.
 
 ## Photo credits
+
+Upper Kachura Lake: Hammadnasim. Manthal Buddha Rock: Sadianq. Shangrila Resort: Abdul mouid. Katpana Desert: Imtiyaz Ali (CC BY-SA 3.0).
 
 The photos come from Wikimedia Commons, licensed CC BY-SA 4.0, and are resized from the originals. The credits must stay on the site:
 
